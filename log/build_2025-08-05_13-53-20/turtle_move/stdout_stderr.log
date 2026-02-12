@@ -1,0 +1,47 @@
+running egg_info
+creating ../../../build/turtle_move/turtle_move.egg-info
+writing ../../../build/turtle_move/turtle_move.egg-info/PKG-INFO
+writing dependency_links to ../../../build/turtle_move/turtle_move.egg-info/dependency_links.txt
+writing entry points to ../../../build/turtle_move/turtle_move.egg-info/entry_points.txt
+writing requirements to ../../../build/turtle_move/turtle_move.egg-info/requires.txt
+writing top-level names to ../../../build/turtle_move/turtle_move.egg-info/top_level.txt
+writing manifest file '../../../build/turtle_move/turtle_move.egg-info/SOURCES.txt'
+reading manifest file '../../../build/turtle_move/turtle_move.egg-info/SOURCES.txt'
+writing manifest file '../../../build/turtle_move/turtle_move.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /root/Final_project/build/turtle_move/build
+creating /root/Final_project/build/turtle_move/build/lib
+creating /root/Final_project/build/turtle_move/build/lib/turtle_move
+copying turtle_move/run1.py -> /root/Final_project/build/turtle_move/build/lib/turtle_move
+copying turtle_move/run2.py -> /root/Final_project/build/turtle_move/build/lib/turtle_move
+copying turtle_move/run3.py -> /root/Final_project/build/turtle_move/build/lib/turtle_move
+copying turtle_move/sum.py -> /root/Final_project/build/turtle_move/build/lib/turtle_move
+copying turtle_move/__init__.py -> /root/Final_project/build/turtle_move/build/lib/turtle_move
+running install
+running install_lib
+creating /root/Final_project/install/turtle_move/lib/python3.10/site-packages/turtle_move
+copying /root/Final_project/build/turtle_move/build/lib/turtle_move/run1.py -> /root/Final_project/install/turtle_move/lib/python3.10/site-packages/turtle_move
+copying /root/Final_project/build/turtle_move/build/lib/turtle_move/run2.py -> /root/Final_project/install/turtle_move/lib/python3.10/site-packages/turtle_move
+copying /root/Final_project/build/turtle_move/build/lib/turtle_move/run3.py -> /root/Final_project/install/turtle_move/lib/python3.10/site-packages/turtle_move
+copying /root/Final_project/build/turtle_move/build/lib/turtle_move/sum.py -> /root/Final_project/install/turtle_move/lib/python3.10/site-packages/turtle_move
+copying /root/Final_project/build/turtle_move/build/lib/turtle_move/__init__.py -> /root/Final_project/install/turtle_move/lib/python3.10/site-packages/turtle_move
+byte-compiling /root/Final_project/install/turtle_move/lib/python3.10/site-packages/turtle_move/run1.py to run1.cpython-310.pyc
+byte-compiling /root/Final_project/install/turtle_move/lib/python3.10/site-packages/turtle_move/run2.py to run2.cpython-310.pyc
+byte-compiling /root/Final_project/install/turtle_move/lib/python3.10/site-packages/turtle_move/run3.py to run3.cpython-310.pyc
+byte-compiling /root/Final_project/install/turtle_move/lib/python3.10/site-packages/turtle_move/sum.py to sum.cpython-310.pyc
+byte-compiling /root/Final_project/install/turtle_move/lib/python3.10/site-packages/turtle_move/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /root/Final_project/install/turtle_move/share/ament_index
+creating /root/Final_project/install/turtle_move/share/ament_index/resource_index
+creating /root/Final_project/install/turtle_move/share/ament_index/resource_index/packages
+copying resource/turtle_move -> /root/Final_project/install/turtle_move/share/ament_index/resource_index/packages
+copying package.xml -> /root/Final_project/install/turtle_move/share/turtle_move
+running install_egg_info
+Copying ../../../build/turtle_move/turtle_move.egg-info to /root/Final_project/install/turtle_move/lib/python3.10/site-packages/turtle_move-0.0.0-py3.10.egg-info
+running install_scripts
+Installing turtle script to /root/Final_project/install/turtle_move/lib/turtle_move
+Installing turtle2 script to /root/Final_project/install/turtle_move/lib/turtle_move
+Installing turtle3 script to /root/Final_project/install/turtle_move/lib/turtle_move
+Installing turtle4 script to /root/Final_project/install/turtle_move/lib/turtle_move
+writing list of installed files to '/root/Final_project/build/turtle_move/install.log'

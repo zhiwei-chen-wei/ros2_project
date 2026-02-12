@@ -1,0 +1,49 @@
+[0.000000] (-) TimerEvent: {}
+[0.000229] (turtle_move) JobQueued: {'identifier': 'turtle_move', 'dependencies': OrderedDict()}
+[0.000292] (turtle_move) JobStarted: {'identifier': 'turtle_move'}
+[0.104083] (-) TimerEvent: {}
+[0.210193] (-) TimerEvent: {}
+[0.316203] (-) TimerEvent: {}
+[0.422618] (-) TimerEvent: {}
+[0.529350] (-) TimerEvent: {}
+[0.636883] (-) TimerEvent: {}
+[0.742906] (-) TimerEvent: {}
+[0.849444] (-) TimerEvent: {}
+[0.956329] (-) TimerEvent: {}
+[1.063003] (-) TimerEvent: {}
+[1.169481] (-) TimerEvent: {}
+[1.225280] (turtle_move) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../../build/turtle_move', 'build', '--build-base', '/root/Final_project/build/turtle_move/build', 'install', '--record', '/root/Final_project/build/turtle_move/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/root/Final_project/turtle_project/src/turtle_move', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'root', 'GIT_ASKPASS': '/root/.vscode-server/bin/488a1f239235055e34e673291fb8d8c810886f81/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu:/usr/lib:/usr/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu:/usr/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'update-motd', 'HOME': '/root', 'TERM_PROGRAM_VERSION': '1.102.3', 'VSCODE_IPC_HOOK_CLI': '/tmp/vscode-ipc-dd01de11-4003-43c5-bd4e-ed2c851b12db.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/root/.vscode-server/bin/488a1f239235055e34e673291fb8d8c810886f81/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/root/.vscode-server/bin/488a1f239235055e34e673291fb8d8c810886f81/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/root/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy', 'COLORTERM': 'truecolor', 'WSL_DISTRO_NAME': 'Ubuntu-22.04', 'QT_QPA_PLATFORM_PLUGIN_PATH': '/usr/lib/x86_64-linux-gnu/qt5/plugins/platforms', 'COLCON_PREFIX_PATH': '/root/Final_project/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'root', 'NAME': 'pc-guitar-nakrab', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/root/.vscode-server/bin/488a1f239235055e34e673291fb8d8c810886f81/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files (x86)/Intel/iCLS Client/:/mnt/c/Program Files/Intel/iCLS Client/:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/Intel/Intel(R) Management Engine Components/DAL:/mnt/c/Program Files/Intel/Intel(R) Management Engine Components/DAL:/mnt/c/Program Files (x86)/Intel/Intel(R) Management Engine Components/IPT:/mnt/c/Program Files/Intel/Intel(R) Management Engine Components/IPT:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files (x86)/ZeroTier/One/:/mnt/d/Git/cmd:/mnt/c/Users/MSI/AppData/Local/Microsoft/WindowsApps:/mnt/d/Microsoft VS Code/bin:/snap/bin:/root/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts', 'DISPLAY': '192.168.0.102:0', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/root/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-aa29d89baa197862.txt', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'VSCODE_GIT_IPC_HANDLE': '/tmp/vscode-git-c66979b6c9.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/root/Final_project/install/turtle_move:/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/root/Final_project/build/turtle_move', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/root/Final_project/build/turtle_move/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/Final_project/install/turtle_move/lib/python3.10/site-packages:/root/Final_project/install/turtle_move/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'HOSTTYPE': 'x86_64', 'WSLENV': 'VSCODE_WSL_EXT_LOCATION/up'}, 'shell': False}
+[1.276592] (-) TimerEvent: {}
+[1.382318] (-) TimerEvent: {}
+[1.489597] (-) TimerEvent: {}
+[1.595534] (-) TimerEvent: {}
+[1.701260] (-) TimerEvent: {}
+[1.711333] (turtle_move) StdoutLine: {'line': b'running egg_info\n'}
+[1.712463] (turtle_move) StdoutLine: {'line': b'writing ../../../build/turtle_move/turtle_move.egg-info/PKG-INFO\n'}
+[1.712834] (turtle_move) StdoutLine: {'line': b'writing dependency_links to ../../../build/turtle_move/turtle_move.egg-info/dependency_links.txt\n'}
+[1.713316] (turtle_move) StdoutLine: {'line': b'writing entry points to ../../../build/turtle_move/turtle_move.egg-info/entry_points.txt\n'}
+[1.713869] (turtle_move) StdoutLine: {'line': b'writing requirements to ../../../build/turtle_move/turtle_move.egg-info/requires.txt\n'}
+[1.714457] (turtle_move) StdoutLine: {'line': b'writing top-level names to ../../../build/turtle_move/turtle_move.egg-info/top_level.txt\n'}
+[1.717186] (turtle_move) StdoutLine: {'line': b"reading manifest file '../../../build/turtle_move/turtle_move.egg-info/SOURCES.txt'\n"}
+[1.718738] (turtle_move) StdoutLine: {'line': b"writing manifest file '../../../build/turtle_move/turtle_move.egg-info/SOURCES.txt'\n"}
+[1.719091] (turtle_move) StdoutLine: {'line': b'running build\n'}
+[1.719208] (turtle_move) StdoutLine: {'line': b'running build_py\n'}
+[1.719757] (turtle_move) StdoutLine: {'line': b'copying turtle_move/sum.py -> /root/Final_project/build/turtle_move/build/lib/turtle_move\n'}
+[1.721146] (turtle_move) StdoutLine: {'line': b'running install\n'}
+[1.721586] (turtle_move) StdoutLine: {'line': b'running install_lib\n'}
+[1.723096] (turtle_move) StdoutLine: {'line': b'copying /root/Final_project/build/turtle_move/build/lib/turtle_move/sum.py -> /root/Final_project/install/turtle_move/lib/python3.10/site-packages/turtle_move\n'}
+[1.732270] (turtle_move) StdoutLine: {'line': b'byte-compiling /root/Final_project/install/turtle_move/lib/python3.10/site-packages/turtle_move/sum.py to sum.cpython-310.pyc\n'}
+[1.745804] (turtle_move) StdoutLine: {'line': b'running install_data\n'}
+[1.746092] (turtle_move) StdoutLine: {'line': b'running install_egg_info\n'}
+[1.748236] (turtle_move) StdoutLine: {'line': b"removing '/root/Final_project/install/turtle_move/lib/python3.10/site-packages/turtle_move-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[1.750037] (turtle_move) StdoutLine: {'line': b'Copying ../../../build/turtle_move/turtle_move.egg-info to /root/Final_project/install/turtle_move/lib/python3.10/site-packages/turtle_move-0.0.0-py3.10.egg-info\n'}
+[1.758220] (turtle_move) StdoutLine: {'line': b'running install_scripts\n'}
+[1.785557] (turtle_move) StdoutLine: {'line': b'Installing turtle script to /root/Final_project/install/turtle_move/lib/turtle_move\n'}
+[1.785861] (turtle_move) StdoutLine: {'line': b'Installing turtle2 script to /root/Final_project/install/turtle_move/lib/turtle_move\n'}
+[1.786137] (turtle_move) StdoutLine: {'line': b'Installing turtle3 script to /root/Final_project/install/turtle_move/lib/turtle_move\n'}
+[1.786395] (turtle_move) StdoutLine: {'line': b'Installing turtle4 script to /root/Final_project/install/turtle_move/lib/turtle_move\n'}
+[1.787110] (turtle_move) StdoutLine: {'line': b"writing list of installed files to '/root/Final_project/build/turtle_move/install.log'\n"}
+[1.807161] (turtle_move) CommandEnded: {'returncode': 0}
+[1.807516] (-) TimerEvent: {}
+[1.827346] (turtle_move) JobEnded: {'identifier': 'turtle_move', 'rc': 0}
+[1.828701] (-) EventReactorShutdown: {}

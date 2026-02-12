@@ -1,0 +1,6 @@
+[console_scripts]
+turtle = turtle_move.run1:main
+turtle2 = turtle_move.run2:main
+turtle3 = turtle_move.run3:main
+turtle4 = turtle_move.sum:main
+

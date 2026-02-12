@@ -1,0 +1,27 @@
+[1.197s] Invoking command in '/root/Final_project/turtle_project/src/turtle_move': PYTHONPATH=/root/Final_project/build/turtle_move/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/Final_project/install/turtle_move/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/turtle_move build --build-base /root/Final_project/build/turtle_move/build install --record /root/Final_project/build/turtle_move/install.log --single-version-externally-managed install_data
+[1.668s] running egg_info
+[1.669s] writing ../../../build/turtle_move/turtle_move.egg-info/PKG-INFO
+[1.669s] writing dependency_links to ../../../build/turtle_move/turtle_move.egg-info/dependency_links.txt
+[1.670s] writing entry points to ../../../build/turtle_move/turtle_move.egg-info/entry_points.txt
+[1.670s] writing requirements to ../../../build/turtle_move/turtle_move.egg-info/requires.txt
+[1.670s] writing top-level names to ../../../build/turtle_move/turtle_move.egg-info/top_level.txt
+[1.673s] reading manifest file '../../../build/turtle_move/turtle_move.egg-info/SOURCES.txt'
+[1.674s] writing manifest file '../../../build/turtle_move/turtle_move.egg-info/SOURCES.txt'
+[1.675s] running build
+[1.675s] running build_py
+[1.675s] copying turtle_move/sum.py -> /root/Final_project/build/turtle_move/build/lib/turtle_move
+[1.676s] running install
+[1.677s] running install_lib
+[1.678s] copying /root/Final_project/build/turtle_move/build/lib/turtle_move/sum.py -> /root/Final_project/install/turtle_move/lib/python3.10/site-packages/turtle_move
+[1.687s] byte-compiling /root/Final_project/install/turtle_move/lib/python3.10/site-packages/turtle_move/sum.py to sum.cpython-310.pyc
+[1.699s] running install_data
+[1.700s] running install_egg_info
+[1.702s] removing '/root/Final_project/install/turtle_move/lib/python3.10/site-packages/turtle_move-0.0.0-py3.10.egg-info' (and everything under it)
+[1.704s] Copying ../../../build/turtle_move/turtle_move.egg-info to /root/Final_project/install/turtle_move/lib/python3.10/site-packages/turtle_move-0.0.0-py3.10.egg-info
+[1.712s] running install_scripts
+[1.739s] Installing turtle script to /root/Final_project/install/turtle_move/lib/turtle_move
+[1.739s] Installing turtle2 script to /root/Final_project/install/turtle_move/lib/turtle_move
+[1.740s] Installing turtle3 script to /root/Final_project/install/turtle_move/lib/turtle_move
+[1.740s] Installing turtle4 script to /root/Final_project/install/turtle_move/lib/turtle_move
+[1.741s] writing list of installed files to '/root/Final_project/build/turtle_move/install.log'
+[1.763s] Invoked command in '/root/Final_project/turtle_project/src/turtle_move' returned '0': PYTHONPATH=/root/Final_project/build/turtle_move/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/Final_project/install/turtle_move/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/turtle_move build --build-base /root/Final_project/build/turtle_move/build install --record /root/Final_project/build/turtle_move/install.log --single-version-externally-managed install_data

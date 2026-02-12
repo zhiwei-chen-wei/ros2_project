@@ -1,0 +1,20 @@
+[0.478s] Invoking command in '/home/weisu/turtle_project/build/turtle_move': PYTHONPATH=/home/weisu/turtle_project/build/turtle_move/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/weisu/turtle_project/install/turtle_move/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/weisu/turtle_project/build/turtle_move/build --no-deps symlink_data
+[0.604s] running develop
+[0.670s] running egg_info
+[0.670s] writing turtle_move.egg-info/PKG-INFO
+[0.670s] writing dependency_links to turtle_move.egg-info/dependency_links.txt
+[0.671s] writing entry points to turtle_move.egg-info/entry_points.txt
+[0.671s] writing requirements to turtle_move.egg-info/requires.txt
+[0.671s] writing top-level names to turtle_move.egg-info/top_level.txt
+[0.672s] reading manifest file 'turtle_move.egg-info/SOURCES.txt'
+[0.672s] writing manifest file 'turtle_move.egg-info/SOURCES.txt'
+[0.673s] running build_ext
+[0.673s] Creating /home/weisu/turtle_project/install/turtle_move/lib/python3.10/site-packages/turtle-move.egg-link (link to .)
+[0.674s] Installing turtle script to /home/weisu/turtle_project/install/turtle_move/lib/turtle_move
+[0.675s] Installing turtle2 script to /home/weisu/turtle_project/install/turtle_move/lib/turtle_move
+[0.675s] Installing turtle3 script to /home/weisu/turtle_project/install/turtle_move/lib/turtle_move
+[0.675s] Installing turtle4 script to /home/weisu/turtle_project/install/turtle_move/lib/turtle_move
+[0.675s] 
+[0.675s] Installed /home/weisu/turtle_project/build/turtle_move
+[0.675s] running symlink_data
+[0.691s] Invoked command in '/home/weisu/turtle_project/build/turtle_move' returned '0': PYTHONPATH=/home/weisu/turtle_project/build/turtle_move/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/weisu/turtle_project/install/turtle_move/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/weisu/turtle_project/build/turtle_move/build --no-deps symlink_data
